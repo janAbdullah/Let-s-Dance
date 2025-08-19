@@ -1,0 +1,323 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #0E0837;
+    font-family: Raleway;
+}
+main{
+    width:80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    gap: 0px;
+}
+.intro{
+    width: 60%;
+}
+.image{
+    width: 60%;
+}
+.image img{
+    width: 100%;
+}
+.intro h2{
+    color: #D61360;
+    margin:20px 0px;
+    font-weight: 500;
+}
+.intro h1{
+    color: white;
+    margin:20px 0px;
+    font-size: 40px;
+    font-weight: 500;
+}
+.intro p{
+    color: #fff;
+    margin:20px 0px;
+}
+.icons i{
+    color:#fff;
+    margin:20px 5px;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.button button{
+    background-color: #0567F3;
+    color: #fff;
+    border: none;
+    padding: 7px 15px;
+    margin:20px 0px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.icons i:hover{
+    background: linear-gradient(135deg, #FE7D69, #BF1934);
+     transform: translateY(-10px);
+     -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.button button:hover{
+    transform: translateY(-10px);
+}
+.tours{
+     width:80%;
+     margin: auto;
+     position: relative;
+     margin-top: 100px;
+     height: 500px;
+}
+.det{
+    width: 65%;
+    position: absolute;
+    bottom: 100px;
+}
+.img{
+    background: linear-gradient(135deg, #FECAA3, #FE3936, #CB1D32, #71013D);
+    width: 35%;
+    height: 480px;
+    position: absolute;
+    right: 0;
+}
+.txt h2{
+     color: #D61360;
+     font-weight: 500;
+}
+.det .music{
+    display: flex;
+    margin-top: 10px;
+}
+.det .music .fest{
+    background-color: #100726;
+    height: 180px;
+    width: 250px;
+}
+.det .music .fest h3{
+     color: #fff;
+     text-align: center;
+     font-weight: 600;
+     margin-top: 35px;
+     margin-bottom: 10px;
+}
+.fest h4{
+    color: #fff;
+    font-weight: 400;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.fest button{
+    background-color: #BB2D3B;
+    border: none;
+    color: #fff;
+    padding: 10px;
+    margin-left: 30px;
+    font-size: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.fest button:hover{
+    background-color: #ad2b38;
+    transform: translateY(-10px);
+}
+.img img{
+    margin-left: 30px;
+    margin-top: 20px;
+    transition: all 1s;
+}
+.img h1{
+    font-size: 40px;
+    color: #fff;
+    margin-left: 30px;
+    font-weight: 500;
+    transition: all 1s;
+}
+.img p{
+    color: #fff;
+    margin-left: 30px;
+    margin-top: 10px;
+    transition: all 1s;
+}
+.img:hover img{
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+}
+.img:hover h1{
+    transform: translateY(-90px);
+}
+.img:hover p{
+    transform: translateY(-90px);
+}
+.j-text h1{
+     color: #D61360;
+     font-weight: 500;
+     text-align: center;
+     font-size: 40px;
+     margin-bottom: 20px;
+}
+.jour{
+    width: 80%;
+    margin: auto;
+}
+.j-text{
+    width: 40%;
+    margin: auto;
+    margin-top: 50px;
+}
+.j-image img{
+    width: 100%;
+}
+.about .us h2{
+     color: #D61360;
+     font-weight: 500;
+}
+.about{
+    width: 70%;
+    margin: auto;
+    margin-top: 60px;
+    display: flex;
+    gap: 20px;
+}
+.about .us h1{
+    font-size: 40px;
+    font-weight: 500;
+    color: #fff;
+    margin-top: 20px;
+}
+.about .us{
+    width: 50%;
+}
+.para{
+    width: 50%;
+    color: #fff;
+}
+.para p{
+    margin: 10px 0;
+}
+.new{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 7)),url('https://demo.moxcreative.com/beatkit/wp-content/uploads/sites/21/2021/04/dj-sound-equipment-at-nightclubs-and-music-festivals-edm-future-house-music-and-so-on.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1070px;
+    width: 100%;
+}
+.list-text h1{
+    color: #D61360;
+    font-weight: 500;
+}
+.list{
+    background-color: #340724;
+    top: 350px;
+    left: 250px;
+    position: absolute;
+
+}
+.album{
+    position: absolute;
+    width: 350px;
+    height: 700px;
+    background-color: #340724;
+    color: #fff;
+    right: 250px;
+    top: 150px;
+    background: linear-gradient(-45deg, #460C3A, #0E0829, #2B0F47);
+    padding: 30px;
+}
+.new{
+    position: relative;
+}
+.beat-img img{
+    position: absolute;
+    left: 250px;
+    width: 350px;
+    top: 30px;
+}
+.list-text{
+    position: absolute;
+    top: 300px;
+    left: 250px;
+}
+.mic .m-mic{
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, #377EE2, #6C66E1);
+  text-align: center;
+  padding: 10px;
+  border-radius: 50%;
+}
+i .bi-mic-fill{
+    text-align: center;
+    color: #fff;
+}
+.mic{
+    display: flex;
+    gap: 25px;
+}
+.nr i{
+    margin: 20px 30px;
+}
+.nr p{
+    margin: 20px 0;
+}
+.album .mic{
+    margin: 15px 0;
+}
+.start{
+    color: #fff;
+    background: linear-gradient(45deg, rgb(70, 12, 58), rgb(14, 8, 41), rgb(43, 15, 71));
+}
+.from i:hover{
+    background: linear-gradient(135deg, #FE7D69, #BF1934);
+     transform: translateY(-10px);
+     -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.from i{
+    display: inline-block;
+    transition: all 0.3s;
+    margin: 0 5px;
+}
+.start{
+    display: flex;
+    gap: 10rem;
+    padding: 3rem;
+    transition: all 0.5s;
+}
+.time{
+    display: flex;
+    gap: 2rem;
+}
+.from{
+    display: flex;
+}
+.start{
+    font-size: larger;   
+}
+.start:hover{
+    scale: 1.2;
+    background: linear-gradient(45deg, rgba(70, 12, 58, 0.5), rgba(14, 8, 41, 0.5), rgba(43, 15, 71, 0.5));
+}
+@media only screen and (max-width:1000px){
+    main{
+        flex-direction: column;
+        width: 100%;
+    }
+    .intro{
+       
+        margin: auto;
+        text-align: center;
+    }
+    main .image{
+        width: 100%;
+        display: none;
+    }  
+    .tours{
+        background-image: url('https://demo.moxcreative.com/beatkit/wp-content/uploads/sites/21/2021/04/header_1-1-e1618242166141.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
